@@ -1,0 +1,30 @@
+# ---- Sensitive Keys (MUST NOT BE UPLOADED) ----
+.env
+
+# ---- Python Cache ----
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# ---- Audio Files (privacy) ----
+*.wav
+*.mp3
+*.ogg
+*.flac
+
+# ---- Streamlit Cache ----
+.streamlit/
+
+# ---- Logs ----
+*.log
+
+# ---- OS Files ----
+.DS_Store
+Thumbs.db
+
+# ---- Virtual Environment ----
+venv/
+.env/
+.env.bak/
+.venv/
